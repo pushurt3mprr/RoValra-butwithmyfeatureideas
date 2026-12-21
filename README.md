@@ -22,13 +22,6 @@ hello, this is my fork of rovalra with some feature ideas i thought could be nic
 <details>
 <summary><strong>Expand instructions</strong></summary>
 
-### Build from source
-
-```bash
-npm install
-npm run build
-```
-
 ### Load into browser
 
 1. Enable **Developer Mode** in your browser’s extensions page
